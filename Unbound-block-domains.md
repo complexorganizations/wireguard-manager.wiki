@@ -75,3 +75,9 @@ rm -f /etc/unbound/unbound.conf.d/explicit.conf
 grep "^0\.0\.0\.0" "/tmp/explicit" | awk '{print "local-data: \""$2" IN A 0.0.0.0\""}' >"/etc/unbound/unbound.conf.d/explicit.conf"
 rm -f /tmp/explicit
 ```
+
+## Last but not least, remember to restart unbound.
+```
+systemctl restart unbound
+service unbound restart
+```

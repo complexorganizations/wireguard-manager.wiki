@@ -14,7 +14,7 @@ To deploy it to digitalocean, which ports will I need to forward?
 - To successfully deploy it to Digitalocean, either the port of your choose or the default port of `51820` must be forwarded.
 
 Do I need to forward the port for unbound if I'm using it?
-- You don't need to forward those ports because all DN# S traffic is routed through the vpn.
+- You don't need to forward those ports because all DNS traffic is routed through the vpn.
 
 #### Installation
 

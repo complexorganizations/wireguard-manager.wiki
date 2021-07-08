@@ -38,3 +38,5 @@ Alternatively, we may use the headless installer option to make this procedure g
 ```
 ./usr/local/bin/wireguard-manager.sh --install
 ```
+
+##### Please go to `README.md` for a comprehensive list of all features and instructions.

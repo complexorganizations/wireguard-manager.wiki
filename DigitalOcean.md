@@ -36,5 +36,5 @@ bash /usr/local/bin/wireguard-manager.sh
 ```
 Alternatively, we may use the headless installer option to make this procedure go faster.
 ```
-.//usr/local/bin/wireguard-manager.sh --install
+./usr/local/bin/wireguard-manager.sh --install
 ```

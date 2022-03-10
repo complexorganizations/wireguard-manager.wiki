@@ -1,8 +1,8 @@
 ### Enable logging
 ```
-echo "logfile: /var/log/unbound.log
-verbosity: 1
-log-queries: yes" >>/etc/unbound/unbound.conf
+echo "\tlogfile: /var/log/unbound.log
+\tverbosity: 1
+\tlog-queries: yes" >>/etc/unbound/unbound.conf
 ```
 ### Create logs files
 ```

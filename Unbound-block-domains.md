@@ -2,10 +2,8 @@
 
 #### Hosts
 ```
-echo "include: /etc/unbound/unbound.conf.d/hosts.conf" >>/etc/unbound/unbound.conf
-curl "https://raw.githubusercontent.com/complexorganizations/content-blocker/main/assets/hosts" -o /tmp/hosts
-awk '$1' /tmp/hosts | awk '{print "local-zone: \""$1"\" redirect\nlocal-data: \""$1" IN A 0.0.0.0\""}' >>/etc/unbound/unbound.conf.d/hosts.conf
-rm -f /tmp/hosts
+echo "/tinclude: /etc/unbound/unbound.conf.d/hosts.conf" >>/etc/unbound/unbound.conf
+curl "https://raw.githubusercontent.com/complexorganizations/content-blocker/main/assets/hosts" | awk '$1' | awk '{print "local-zone: \""$1"\" always_refuse"}' >/etc/unbound/unbound.conf.d/hosts.conf
 ```
 
 ---
@@ -14,9 +12,7 @@ rm -f /tmp/hosts
 
 #### Hosts
 ```
-curl "https://raw.githubusercontent.com/complexorganizations/content-blocker/main/assets/hosts" -o /tmp/hosts
-awk '$1' /tmp/hosts | awk '{print "local-zone: \""$1"\" redirect\nlocal-data: \""$1" IN A 0.0.0.0\""}' >>/etc/unbound/unbound.conf.d/hosts.conf
-rm -f /tmp/hosts
+curl "https://raw.githubusercontent.com/complexorganizations/content-blocker/main/assets/hosts" | awk '$1' | awk '{print "local-zone: \""$1"\" always_refuse"}' >/etc/unbound/unbound.conf.d/hosts.conf
 ```
 
 ## Last but not least, remember to restart unbound.

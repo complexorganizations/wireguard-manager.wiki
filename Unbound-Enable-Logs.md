@@ -1,6 +1,6 @@
 ### Enable logging
 ```
-echo "\tlogfile: /var/log/unbound.log
+echo -e "\tlogfile: /var/log/unbound.log
 \tverbosity: 1
 \tlog-queries: yes" >>/etc/unbound/unbound.conf
 ```

@@ -1,0 +1,18 @@
+### Block domains using unbound.
+```
+echo -e "/tinclude: /etc/unbound/unbound.conf.d/hosts.conf" >>/etc/unbound/unbound.conf
+curl "https://raw.githubusercontent.com/complexorganizations/content-blocker/main/assets/hosts" | awk '$1' | awk '{print "local-zone: \""$1"\" always_refuse"}' >/etc/unbound/unbound.conf.d/hosts.conf
+systemctl restart unbound
+service unbound restart
+```
+
+### Unbound enable logging.
+```
+echo -e "\tlogfile: /var/log/unbound.log
+\tlog-queries: yes" >>/etc/unbound/unbound.conf
+touch /var/log/unbound.log
+chown unbound:unbound /var/log/unbound.log
+systemctl restart unbound
+service unbound restart
+tail -f /var/log/unbound.log
+```

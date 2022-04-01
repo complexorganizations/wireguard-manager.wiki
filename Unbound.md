@@ -16,3 +16,10 @@ systemctl restart unbound
 service unbound restart
 tail -f /var/log/unbound.log
 ```
+
+### Unbound not resolving domains.
+```
+sed -i "s|auto-trust-anchor-file: /var/lib/unbound/root.key|# auto-trust-anchor-file: /var/lib/unbound/root.key|" /etc/unbound/unbound.conf
+systemctl restart unbound
+service unbound restart
+```

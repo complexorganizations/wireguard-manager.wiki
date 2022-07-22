@@ -19,23 +19,23 @@ Do I need to forward the port for unbound if I'm using it?
 #### Installation
 
 Let's begin by generating the droplet on DigitalOcean, and then ssh into the droplet
-```
+``` bash
 $ ssh root@127.0.0.1 # [Replace `root` with the username of your droplet. Replace `127.0.0.1` with the IP address of your droplet]
 ```
 Let's download the wireguard-manager file once you've successfully ssh'd into your droplet.
-```
+``` bash
 curl https://raw.githubusercontent.com/complexorganizations/wireguard-manager/main/wireguard-manager.sh --create-dirs -o /usr/local/bin/wireguard-manager.sh
 ```
 Let's start by making the file executable.
-```
+``` bash
 chmod +x /usr/local/bin/wireguard-manager.sh
 ```
 Let's execute the file and see what configurations are created.
-```
+``` bash
 bash /usr/local/bin/wireguard-manager.sh
 ```
 Alternatively, we may use the headless installer option to make this procedure go faster.
-```
+``` bash
 bash /usr/local/bin/wireguard-manager.sh --install
 ```
 

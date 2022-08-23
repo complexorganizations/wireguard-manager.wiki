@@ -8,6 +8,7 @@ service unbound restart
 
 ### Unbound enable logging.
 ``` bash
+sed -i "s|verbosity: 0|verbosity: 1|" /etc/unbound/unbound.conf
 echo -e "\tlogfile: /var/log/unbound.log
 \tlog-queries: yes" >>/etc/unbound/unbound.conf
 touch /var/log/unbound.log

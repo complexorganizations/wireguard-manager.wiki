@@ -1,35 +1,34 @@
-### Understanding the Backup Process for WireGuard Manager
+# WireGuard Manager Backup Guide
 
-The backup process involves creating a duplicate of essential files required to transfer WireGuard Manager from one system to another. This ensures a seamless transition and restoration of settings on a different system.
+This guide outlines the process for backing up WireGuard Manager, ensuring that you can transfer the application and its configurations seamlessly between systems.
 
-### Which Files Are Included in the Backup?
+## Essential Backup Files
 
-The backup specifically includes the following configuration file:
+For a successful backup, the critical file to include is:
 
-- `/etc/wireguard/wg0.conf`
+- **Configuration File:** `/etc/wireguard/wg0.conf` contains all the necessary settings for WireGuard Manager to function correctly.
 
-This file contains the necessary configuration details for WireGuard Manager.
+## Backup Storage
 
-### Backup Storage Location
+The backup is packaged as a compressed ZIP archive, located at:
 
-The backup is stored as a compressed zip file at this location:
+- **Location:** `/var/backups/wireguard-manager.zip`
 
-- `/var/backups/wireguard-manager.zip`
+You can easily access and transfer this file to facilitate the backup process.
 
-This file can be accessed and transferred as needed for backup purposes.
+## Secure Password Management
 
-### Backup Password Storage
+The backup's access password is securely stored in a hidden file within the user's home directory:
 
-The password for accessing the backup is securely stored in a hidden file within the user's home directory:
+- **Password File:** `${HOME}/.wireguard-manager`
 
-- `${HOME}/.wireguard-manager`
+This method ensures the password's security, keeping it separate from the backup archive.
 
-This approach ensures that the password is kept safe and separate from the backup file.
+## Restoration Process
 
-### Restoring From Backup
+To restore WireGuard Manager from the backup:
 
-To restore WireGuard Manager using the backup, move or access the backup file located at:
+1. Locate the backup archive: `/var/backups/wireguard-manager.zip`
+2. Transfer and extract this file to a suitable location on the target system.
 
-- `/var/backups/wireguard-manager.zip`
-
-This file should be placed in an appropriate location on the new system for the restoration process.
+Following these steps will restore WireGuard Manager to its previous state, with all configurations intact.

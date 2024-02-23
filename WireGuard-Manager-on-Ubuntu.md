@@ -1,5 +1,3 @@
-Adapting the provided Raspberry Pi guide for Ubuntu, here's a step-by-step guide to set up WireGuard Manager on an Ubuntu system:
-
 ### Installing WireGuard Manager on Ubuntu: A Step-by-Step Guide
 
 #### 1. Prerequisites

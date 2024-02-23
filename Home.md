@@ -4,7 +4,7 @@ Welcome to the official documentation page for WireGuard Manager. Here, you will
 
 ## Getting Started
 
-- [**Introduction to WireGuard Manager**](/introduction.md)
+- [**Introduction to WireGuard Manager**](https://github.com/complexorganizations/wireguard-manager/wiki/Introduction-to-WireGuard-Manager)
 
   - Learn about WireGuard Manager, its features, and how it can enhance your VPN experience.
 

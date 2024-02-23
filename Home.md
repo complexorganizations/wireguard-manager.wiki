@@ -13,12 +13,12 @@ Welcome to the official documentation page for WireGuard Manager. Here, you will
 
 ## Detailed Installation Guides
 
-- [**Ubuntu**](/installation/ubuntu.md)
-- [**Debian**](/installation/debian.md)
-- [**CentOS**](/installation/centos.md)
-- [**Fedora**](/installation/fedora.md)
-- [**Arch Linux**](/installation/arch-linux.md)
-- [**FreeBSD**](/installation/freebsd.md)
+- [**Ubuntu**](https://github.com/complexorganizations/wireguard-manager/wiki/WireGuard-Manager-on-Ubuntu)
+- [**Debian**](https://github.com/complexorganizations/wireguard-manager/wiki/WireGuard-Manager-on-Debian)
+- [**CentOS**](https://github.com/complexorganizations/wireguard-manager/wiki/WireGuard-Manager-on-CentOS)
+- [**Fedora**](https://github.com/complexorganizations/wireguard-manager/wiki/WireGuard-Manager-on-Fedora)
+- [**Arch Linux**](https://github.com/complexorganizations/wireguard-manager/wiki/WireGuard-Manager-on-Arch-Linux)
+- [**FreeBSD**](https://github.com/complexorganizations/wireguard-manager/wiki/WireGuard-Manager-on-FreeBSD)
 - [**More Systems...**](/installation/others.md)
 
 ## Advanced Configuration

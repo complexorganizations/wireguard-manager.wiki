@@ -13,7 +13,7 @@ Welcome to the official documentation page for WireGuard Manager. Here, you will
 
 ## Detailed Installation Guides
 
-- [**Ubuntu**](https://github.com/complexorganizations/wireguard-manager/wiki/WireGuard-Manager-on-Ubuntu)
+- [**Ubuntu**](/installation/ubuntu.md)
 - [**Debian**](/installation/debian.md)
 - [**CentOS**](/installation/centos.md)
 - [**Fedora**](/installation/fedora.md)
